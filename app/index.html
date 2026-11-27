@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestEgg — Household Budget</title>
+<meta name="description" content="NestEgg: a household budget site. Track income and spending, keep every category inside its limit, and grow your savings goals.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23166534'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23f7f5f0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <span class="brand-name">NestEgg</span>
+      <span class="brand-sub">Household Budget</span>
+    </a>
+    <nav class="main-nav" aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>NestEgg keeps the Wijaya household budget. Your entries live only in this browser (localStorage) — nothing is sent anywhere.</p>
+    <p><button type="button" id="reset-demo" class="link-button">Reset demo data</button> · November 2026 figures are the household's real month so far.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="chart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
